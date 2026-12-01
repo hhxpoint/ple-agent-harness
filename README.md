@@ -1,3 +1,6 @@
+> **Status (2026-12-01):** Kaggle writeup submitted — https://www.kaggle.com/competitions/physical-engineerings-last-exam/writeups/new-writeup-1796109991406
+> The exact entry is the `submission` branch (commit `4fccb8f`). This `main` branch adds the 560x280 card and the progress log ([PROGRESS.md](PROGRESS.md)).
+
 # Submission template: Pi on Claude Opus 5.5
 
 A working entry for the Physical-Engineering’s Last Exam harness competition: the [Pi](https://github.com/badlogic/pi-mono) coding agent calling `google-cloud/claude-opus-5-5`.
