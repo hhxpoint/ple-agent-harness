@@ -30,3 +30,12 @@ A working entry for the Physical-Engineering’s Last Exam harness competition: 
 | `package.json`, `package-lock.json` | Pi 1.1.0 and every package it uses, pinned. To upgrade, edit `package.json`, run `npm install --package-lock-only`, commit both |
 | `artifacts/` | The dev-set artifacts the portal grades, one folder per dev task |
 | `AGENTS.md` | The full rules, for a coding agent working on your entry |
+
+<!-- project-chart:start -->
+
+## Project Composition
+
+<a href="assets/project-composition.svg"><img src="assets/project-composition.svg" alt="File type composition of hhxpoint/ple-agent-harness" width="100%"></a>
+
+<sub>114 files by type · snapshot 2026-12-02</sub>
+<!-- project-chart:end -->
